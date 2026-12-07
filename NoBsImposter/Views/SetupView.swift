@@ -179,6 +179,12 @@ struct SetupView: View {
                 .textInputAutocapitalization(.words)
                 .autocorrectionDisabled()
                 .submitLabel(.done)
+                // The UIKit-backed field ignores the in-app right-to-left
+                // direction and lays out its text left-to-right. Pin it to
+                // left-to-right and align the text to the right edge for
+                // right-to-left languages instead.
+                .multilineTextAlignment(model.language.isRTL ? .trailing : .leading)
+                .environment(\.layoutDirection, .leftToRight)
         }
         .padding(.horizontal, 18)
         .padding(.vertical, 12)
