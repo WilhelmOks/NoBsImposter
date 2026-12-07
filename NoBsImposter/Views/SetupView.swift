@@ -14,6 +14,8 @@ struct SetupView: View {
     @State private var showingCategorySheet = false
     @State private var showingHowToPlay = false
     @State private var namesEditMode: EditMode = .inactive
+    /// The player name field being edited, if any.
+    @FocusState private var focusedNameIndex: Int?
 
     var body: some View {
         ScrollView {
@@ -29,7 +31,11 @@ struct SetupView: View {
         }
         .scrollIndicators(.hidden)
         .safeAreaInset(edge: .bottom) {
-            startButton
+            // Hide the start button while a name is being typed, so it doesn't
+            // ride up with the keyboard and cover the other name fields.
+            if focusedNameIndex == nil {
+                startButton
+            }
         }
         .sheet(isPresented: $showingCategorySheet) {
             CategorySelectionSheet(model: model)
@@ -179,6 +185,7 @@ struct SetupView: View {
                 .textInputAutocapitalization(.words)
                 .autocorrectionDisabled()
                 .submitLabel(.done)
+                .focused($focusedNameIndex, equals: index)
                 // The UIKit-backed field ignores the in-app right-to-left
                 // direction and lays out its text left-to-right. Pin it to
                 // left-to-right and align the text to the right edge for
