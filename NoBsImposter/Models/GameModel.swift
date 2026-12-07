@@ -79,6 +79,8 @@ final class GameModel {
     init() {
         load()
         isLoaded = true
+        // Save once so a language adopted from the system in `load()` sticks.
+        persist()
     }
 
     // MARK: Derived state
@@ -177,6 +179,7 @@ final class GameModel {
         static let playerNames = "imposter.playerNames"
         static let imposterKnowsCategory = "imposter.imposterKnowsCategory"
         static let keepScreenOn = "imposter.keepScreenOn"
+        static let lastSystemLanguage = "imposter.lastSystemLanguage"
     }
 
     private func persist() {
@@ -196,6 +199,15 @@ final class GameModel {
 
         if let raw = d.string(forKey: Key.language), let lang = AppLanguage(rawValue: raw) {
             language = lang
+        }
+        // Follow the system language (device language on first launch, or the
+        // per-app language from the Settings app) whenever it has changed since
+        // the last launch. Otherwise the language picked in-app is kept.
+        if let raw = Bundle.main.preferredLocalizations.first,
+           let systemLanguage = AppLanguage(rawValue: raw),
+           raw != d.string(forKey: Key.lastSystemLanguage) {
+            language = systemLanguage
+            d.set(raw, forKey: Key.lastSystemLanguage)
         }
         if d.object(forKey: Key.playerCount) != nil {
             playerCount = min(max(playerRange.lowerBound, d.integer(forKey: Key.playerCount)),
