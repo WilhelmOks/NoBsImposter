@@ -584,7 +584,7 @@ enum WordData {
             "bald eagle", "falcon", "hawk", "buzzard", "owl",
             "great horned owl", "snowy owl", "parrot", "cockatoo", "macaw",
             "parakeet", "canary", "pigeon", "sparrow", "blackbird",
-            "thrush", "robin", "tit", "chaffinch", "starling",
+            "thrush", "robin", "chaffinch", "starling",
             "swallow", "swift", "cuckoo", "woodpecker", "magpie",
             "crow", "raven", "jay", "stork", "heron",
             "flamingo", "pelican", "seagull", "duck", "goose",

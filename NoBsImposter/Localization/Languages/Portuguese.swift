@@ -185,7 +185,7 @@ extension WordData {
             "hiena", "suricato", "rinoceronte", "hipopótamo", "girafa",
             "zebra", "gnu", "búfalo", "bisão", "iaque",
             "camelo", "dromedário", "lhama", "alpaca", "rena",
-            "alce", "cervo", "veado", "javali", "texugo",
+            "alce", "cervo", "javali", "texugo",
             "doninha", "lontra", "castor", "ouriço", "toupeira",
             "morcego", "orangotango", "chimpanzé", "gorila", "gibão",
             "macaco", "babuíno", "lêmure", "coala", "canguru",
