@@ -184,8 +184,13 @@ struct SetupView: View {
             TextField(s.playerTitle(index + 1), text: $model.playerNames[index])
                 .textInputAutocapitalization(.words)
                 .autocorrectionDisabled()
-                .submitLabel(.done)
+                // Return moves on to the next player's name; the last one closes
+                // the keyboard.
+                .submitLabel(index < model.playerCount - 1 ? .next : .done)
                 .focused($focusedNameIndex, equals: index)
+                .onSubmit {
+                    focusedNameIndex = index < model.playerCount - 1 ? index + 1 : nil
+                }
                 // The UIKit-backed field ignores the in-app right-to-left
                 // direction and lays out its text left-to-right. Pin it to
                 // left-to-right and align the text to the right edge for
