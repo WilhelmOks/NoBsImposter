@@ -28,8 +28,8 @@ How to play:
 Features:
 • 100% free, forever — no ads, no purchases, no subscriptions, no account
 • Works completely offline
-• 2,000+ words per language across 10 categories (Celebrities, Movies, Animals, Food & Drink, Countries, Sports, Jobs, Everyday Objects, Instruments, Landmarks)
-• English and German
+• Thousands of words across 10 categories (Celebrities, Movies, Animals, Food & Drink, Countries, Sports, Jobs, Everyday Objects, Instruments, Landmarks)
+• Available in 11 languages: English, German, Spanish, French, Italian, Portuguese, Japanese, Korean, Chinese, Russian and Arabic
 • 3–12 players, pass-and-play on a single device
 • Pick your categories, name your players, and set how many imposters
 • Optional: tell the imposter the category — or leave them completely in the dark
@@ -59,8 +59,8 @@ So wird gespielt:
 Features:
 • 100 % kostenlos — keine Werbung, keine Käufe, keine Abos, kein Konto
 • Funktioniert komplett offline
-• Über 2.000 Wörter pro Sprache in 10 Kategorien (Prominente, Filme, Tiere, Essen & Trinken, Länder, Sport, Berufe, Alltagsgegenstände, Musikinstrumente, Sehenswürdigkeiten)
-• Deutsch und Englisch
+• Tausende Wörter in 10 Kategorien (Prominente, Filme, Tiere, Essen & Trinken, Länder, Sport, Berufe, Alltagsgegenstände, Musikinstrumente, Sehenswürdigkeiten)
+• In 11 Sprachen verfügbar: Deutsch, Englisch, Spanisch, Französisch, Italienisch, Portugiesisch, Japanisch, Koreanisch, Chinesisch, Russisch und Arabisch
 • 3–12 Spieler, Pass-and-Play auf einem Gerät
 • Kategorien wählen, Spieler benennen, Anzahl der Imposter einstellen
 • Optional: Imposter kennt die Kategorie – oder tappt völlig im Dunkeln
