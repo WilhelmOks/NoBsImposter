@@ -42,6 +42,7 @@ struct RevealView: View {
             bottomBar
         }
         .padding(24)
+        .limitedContentWidth()
         .confirmationDialog(s.quitGameTitle,
                             isPresented: $showingQuitConfirmation,
                             titleVisibility: .visible) {

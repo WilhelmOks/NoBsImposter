@@ -25,6 +25,7 @@ struct SetupView: View {
             }
             .padding(20)
             .padding(.bottom, 96)
+            .limitedContentWidth()
         }
         .scrollIndicators(.hidden)
         .safeAreaInset(edge: .bottom) {
@@ -240,6 +241,7 @@ struct SetupView: View {
         }
         .padding(.horizontal, 20)
         .padding(.bottom, 8)
+        .limitedContentWidth()
     }
 }
 

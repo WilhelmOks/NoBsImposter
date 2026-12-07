@@ -49,6 +49,7 @@ struct SummaryView: View {
             buttons
         }
         .padding(24)
+        .limitedContentWidth()
         .confirmationDialog(s.revealSolutionTitle,
                             isPresented: $showingSolutionConfirmation,
                             titleVisibility: .visible) {

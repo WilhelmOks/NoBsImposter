@@ -13,6 +13,19 @@ import SwiftUI
 enum AppTheme {
     /// Primary accent used for prominent buttons and highlights.
     static let accent = Color(red: 0.16, green: 0.80, blue: 0.70) // teal
+
+    /// Maximum width of the screen content, so layouts don't stretch across
+    /// wide iPad screens. Narrower than any iPad, wider than any iPhone.
+    static let maxContentWidth: CGFloat = 600
+}
+
+extension View {
+    /// Caps the view at `AppTheme.maxContentWidth` and centers it in the
+    /// available space. Has no effect on iPhone-sized screens.
+    func limitedContentWidth() -> some View {
+        frame(maxWidth: AppTheme.maxContentWidth)
+            .frame(maxWidth: .infinity)
+    }
 }
 
 /// The app-wide background: a deep neutral-slate gradient with a couple of
